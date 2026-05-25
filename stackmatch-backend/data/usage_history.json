@@ -1,0 +1,458 @@
+[
+  {
+    "id": "af9407cf-2e45-4ab1-bd69-e3abc8191f5b",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "database",
+    "tag": "java",
+    "timestamp": "2026-05-24T07:26:44.675280+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "964b7a2a-a9d7-4cc2-b8ca-40c5e41328f4",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "database",
+    "tag": "java",
+    "timestamp": "2026-05-24T07:42:27.183013+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "8a556ba7-22bd-404e-9e76-efd6b595d71f",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "database",
+    "tag": "php",
+    "timestamp": "2026-05-24T07:54:32.792565+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "d73bc595-026d-45ae-bad7-27b019d2acbb",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "cara melakukan konek ke databse",
+    "tag": "php",
+    "timestamp": "2026-05-24T07:54:55.782696+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "0b4e3a96-914a-4880-a290-a31d49804d8c",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "connect database",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:10:33.262009+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "21404b9c-59c9-462f-b63a-d41e377b5a3e",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek ke database",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:36:07.730185+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "28dcda16-39db-4da0-93e2-69e8f7bf270a",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:41:12.261882+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "c33ccf52-627f-4af1-9ced-43063ca24298",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:43:59.538889+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "5195b2ca-b246-4959-bc79-12cb1f65d282",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "How can I reverse a NSArray in Objective-C?",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:44:06.147648+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "1276a3da-e1c7-4593-b7f8-0f40a0ffd1fd",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "How to check if a string contains a specific word in PHP?",
+    "tag": "php",
+    "timestamp": "2026-05-24T08:44:43.943346+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "8a1b0f83-922e-44d7-80f2-5ce64bcec667",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "cara konek dengan database",
+    "tag": "java",
+    "timestamp": "2026-05-24T08:47:48.342160+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "9a25fbcd-fe7e-4dea-89ce-11acbe97d924",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "cara konek dengan database",
+    "tag": "java",
+    "timestamp": "2026-05-24T08:48:16.717672+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "20aff879-6f55-403c-9895-94a2f64f5c0d",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "cara konek dengan database",
+    "tag": "java",
+    "timestamp": "2026-05-24T08:50:48.600028+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "aa71d659-95a1-467b-a45b-e08f9b5aade8",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "cara konek dengan database",
+    "tag": "java",
+    "timestamp": "2026-05-24T08:51:29.044671+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "c1e901c5-443c-4ad3-b5e7-63275c5d4005",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek databse",
+    "tag": "php",
+    "timestamp": "2026-05-24T09:12:22.442012+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "abaf39bd-e3fe-4164-a4df-be67992dc9ce",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-24T09:40:33.707531+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "55dbeb74-e1c4-4b6e-82f6-9c3d87e2bce2",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "java",
+    "timestamp": "2026-05-24T09:48:56.757795+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "4a8be600-8978-44ed-b893-1daf6566bba5",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T11:35:53.541785+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "d0a0d839-cc32-4158-bdbd-636fd1df74fe",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:36:04.183981+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "8b7bdfcd-67d4-4bce-97f1-956f17762e2e",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:36:14.964269+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "e4ecc65a-7478-4ea5-a264-7c637db1ff64",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T11:38:25.734348+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "eb85246a-3d57-4284-bc7e-dc00abb54f18",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "java",
+    "timestamp": "2026-05-25T11:38:32.795406+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "74ccb6f7-3136-4ed9-bed1-1d4ec094e391",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:41:18.359867+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "8a295dcf-b0ee-433c-9d6b-2c31208017c8",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "javascript",
+    "timestamp": "2026-05-25T11:43:15.851229+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "eaf989da-089a-44e8-893b-f626ae7baa4a",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "haskell",
+    "timestamp": "2026-05-25T11:49:36.485876+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "df0859b2-606c-454e-bfb2-0fe962e8ea1f",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "java",
+    "timestamp": "2026-05-25T11:49:46.897391+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "c114d16b-915c-496f-a92f-2799d35df6c4",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "haskell",
+    "timestamp": "2026-05-25T11:49:52.361168+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "02b5d2c5-9f43-4498-8760-19f2268322fa",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "c#",
+    "timestamp": "2026-05-25T11:49:56.506103+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "90dba5b7-58fe-4826-8e97-75612b1119a3",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "assembly",
+    "timestamp": "2026-05-25T11:50:04.867980+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "0ed30973-e4f1-4b10-a390-aad347628fbc",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:50:11.154529+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "61b97cc2-54ed-431e-acf0-9adfa9467794",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:56:05.288667+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "4856937f-d221-4401-a63e-0166ad030c90",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T11:56:24.520917+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "cf91e056-ae9b-4b1d-abf5-d59ffcd5d56c",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T11:59:02.280940+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "8357d49d-2a27-4320-958f-35a1c416af7a",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T12:01:47.758904+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "4b2a890d-e64a-427c-80ad-eb69985332fb",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T12:02:11.174443+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "ab026182-abcb-4eef-a720-db7fc832a61e",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T12:02:19.787302+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "530adcbb-61aa-45fb-a22f-b88348dce8d4",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T12:02:31.262544+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "40d1b573-d1d7-49f0-abe6-a2256583c206",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "koneksi database",
+    "tag": "python",
+    "timestamp": "2026-05-25T12:02:57.998408+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "d64b6ae0-efc7-4bf3-a937-598988b31322",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T12:42:08.467484+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "4d7d79a7-b114-4b79-bcdd-018c6a176d72",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T12:44:18.185677+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "08574aa8-243b-4342-852f-76423ae9739d",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T12:45:17.793033+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "095439fb-7c25-4c7b-ae00-22fad54d7682",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "PHP array delete by value (not key)",
+    "tag": null,
+    "timestamp": "2026-05-25T12:50:26.312094+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "60bc778c-f791-406e-87ec-8e8bf91f926a",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "PHP array delete by value (not key)",
+    "tag": null,
+    "timestamp": "2026-05-25T12:50:38.183171+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "fd71a048-c802-4d4e-8dac-6e1734fe8617",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "kon",
+    "tag": null,
+    "timestamp": "2026-05-25T12:50:58.461586+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "edf9053d-786f-4af8-a8a9-b0078f90232f",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "PHP array delete by value (not key)",
+    "tag": null,
+    "timestamp": "2026-05-25T12:56:40.229727+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "1f541a2a-5580-439d-bab9-78067e1bbfc3",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T13:00:26.626127+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "86fd960f-fc2d-4c9a-8c0e-8aae46dd641b",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "Map two lists into a dictionary in Python",
+    "tag": null,
+    "timestamp": "2026-05-25T13:02:26.731098+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "e348788f-3980-47a8-9ea1-937ba6e382d3",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "Download a file from a server with JavaScript / Typescript",
+    "tag": null,
+    "timestamp": "2026-05-25T13:02:34.949151+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "6f60427c-08a4-48e6-acbe-880dcd503c7c",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "How can I find a memory leak on Heroku?",
+    "tag": null,
+    "timestamp": "2026-05-25T13:02:39.413504+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "05e4112d-46a9-47ca-84dc-53cd9e520fa7",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "python",
+    "timestamp": "2026-05-25T13:10:50.466898+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "6fc350e6-cd29-4653-9a2b-47e84d9f8c68",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T13:29:55.236803+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "73ed3728-f4d7-4379-b04a-59e60d2b9ae2",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "bagaiaman menggunakan JPA",
+    "tag": "java",
+    "timestamp": "2026-05-25T13:42:26.796147+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "32793ff6-aad2-4152-8c19-f0eb9a633206",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "melakukan get data",
+    "tag": "python",
+    "timestamp": "2026-05-25T13:54:13.029071+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "664455f7-07aa-4f97-a89b-70d30ccb2ddc",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "bagaiaman menggunakan JPA",
+    "tag": "java",
+    "timestamp": "2026-05-25T14:16:52.559893+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "7c90b49b-dfc1-4566-9830-22122a48d212",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T14:44:51.932519+00:00",
+    "result_count": 5
+  },
+  {
+    "id": "c7e45bbb-6116-4d35-8a91-7ab4dabe4440",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T14:45:01.118887+00:00",
+    "result_count": 10
+  },
+  {
+    "id": "7f7805a8-886a-489b-9d35-1ef7331896af",
+    "user_id": "7ea54cf4-e12e-44e0-b2ee-47d24056dd42",
+    "query": "konek database",
+    "tag": "php",
+    "timestamp": "2026-05-25T14:54:40.125733+00:00",
+    "result_count": 5
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "feedback_id": "fb_f20a14d0ab58",
+    "user_id": "07ad90c8-ab7d-410f-9140-2657ed53900b",
+    "question_id": 1,
+    "query": "how to sort a list",
+    "rating": 4,
+    "comment": "Sangat relevan!",
+    "timestamp": "2026-05-24T09:45:18.579447+00:00"
+  },
+  {
+    "feedback_id": "fb_6cb66acd745b",
+    "user_id": "dc2370fd-66d8-4fb2-b876-9469a3a76ddf",
+    "question_id": 1,
+    "query": "how to sort a list",
+    "rating": 4,
+    "comment": "Sangat relevan!",
+    "timestamp": "2026-05-24T09:45:47.178601+00:00"
+  },
+  {
+    "feedback_id": "fb_2d80d5e74e7f",
+    "user_id": "d14334bd-601f-4a65-b92b-7464f92143a7",
+    "question_id": 1,
+    "query": "how to sort a list",
+    "rating": 4,
+    "comment": "Sangat relevan!",
+    "timestamp": "2026-05-24T09:46:10.106361+00:00"
+  },
+  {
+    "feedback_id": "fb_6b0d5859e8b1",
+    "user_id": "8744f910-e2be-41a6-83f1-30f51eaa3893",
+    "question_id": 1,
+    "query": "how to sort a list",
+    "rating": 4,
+    "comment": "Sangat relevan!",
+    "timestamp": "2026-05-25T12:23:20.967084+00:00"
+  },
+  {
+    "feedback_id": "fb_bdac86455738",
+    "user_id": "ecc9b678-3e6c-4f9d-a703-2b6aa145319b",
+    "question_id": 1,
+    "query": "how to sort a list",
+    "rating": 4,
+    "comment": "Sangat relevan!",
+    "timestamp": "2026-05-25T12:23:56.154394+00:00"
+  }
+]
